@@ -23,7 +23,7 @@
 
   <!-- Top Announcement Bar -->
   <div data-promo class="bg-[#2e1b0f] text-[#f7f1e3] text-xs py-2 px-4 text-center tracking-wider">
-    🛍️ <strong>Payday Sale</strong> • <strong>RM19.90 only</strong> • 25–28 November 2026
+    ✨ <strong>End Year Sale (4 Days Only)</strong> • <strong>RM19.90 only</strong> (NP RM25.90) + Free Gelamé Stickers • 3–6 December 2026
   </div>
 
   <!-- Navigation -->
@@ -55,13 +55,15 @@
     </nav>
   </header>
 
-  <!-- Payday Sale banner (hides itself after the sale ends) -->
+  <!-- End Year Sale banner (hides itself after the sale ends) -->
   <section data-promo class="max-w-6xl mx-auto px-6 pt-8">
-    <img src="/images/payday-sale.jpg" width="1000" height="838" alt="Payday Sale: Gelamé candles RM19.90 only, from 25 to 28 November 2026. Order by WhatsApp or on this website." class="w-full h-auto rounded-3xl border-4 border-[#f1d3e2]">
+    <a href="#shop-product" class="block max-w-xl mx-auto">
+      <img src="/assets/aistudio/gelame_year_end_sale_b3fa33ff.png" alt="End Year Sale: Gelamé candles RM19.90 only (NP RM25.90) plus Free Gelamé Stickers per order, 4 days only from 3 to 6 December 2026." class="w-full h-auto rounded-3xl border-4 border-[#f1d3e2] shadow-lg">
+    </a>
   </section>
 
   <!-- Hero & Featured Product -->
-  <main class="max-w-6xl mx-auto px-6 py-10 md:py-16">
+  <main id="shop-product" class="max-w-6xl mx-auto px-6 py-10 md:py-16">
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
       
       <!-- Product Gallery -->
@@ -91,12 +93,13 @@
         
         <div class="flex items-baseline gap-3 mb-6">
           <span class="text-3xl font-semibold text-stone-900">RM 19.90</span>
+          <span data-promo class="text-lg text-stone-400 line-through">RM 25.90</span>
           <span class="text-sm text-stone-500 uppercase tracking-wider">/ 100ml Amber Jar</span>
         </div>
 
         <div data-promo class="mb-6 rounded-2xl bg-[#2e1b0f] text-[#f7f1e3] p-4 text-sm">
-          <span class="block text-xs uppercase tracking-[0.25em] font-semibold mb-1 text-[#bcd160]">🛍️ Payday Sale</span>
-          <strong>RM19.90 only</strong>, from 25th to 28th November 2026. Don't miss out on our special payday sale!
+          <span class="block text-xs uppercase tracking-[0.25em] font-semibold mb-1 text-[#bcd160]">✨ End Year Sale • 4 Days Only</span>
+          <strong>RM19.90 only</strong> (NP RM25.90) + <strong>Free Gelamé Stickers</strong> per order, from 3rd to 6th December 2026!
         </div>
 
         <p class="mb-6 text-sm text-stone-600">Shipping: flat rate RM8 (Peninsular) / RM15 (East Malaysia). <strong>Free shipping when you buy 3 or more candles.</strong></p>
@@ -494,8 +497,8 @@
       wa.innerHTML = '<span>Order via WhatsApp instead</span>';
     }
 
-    // Payday Sale ends 28 Nov 2026, 11:59pm Malaysia time: remove the sale banners automatically
-    if (Date.now() > Date.parse('2026-11-28T23:59:59+08:00')) {
+    // End Year Sale ends 6 Dec 2026, 11:59pm Malaysia time: remove the sale banners automatically
+    if (Date.now() > Date.parse('2026-12-06T23:59:59+08:00')) {
       document.querySelectorAll('[data-promo]').forEach(el => el.remove());
     }
 
